@@ -1,0 +1,6 @@
+{
+  "name": "Sri Kothapalli Sweets & Bakery",
+  "description": "Traditional Andhra confections, freshly baked goods, savory namkeens, celebration cakes, and seasonal juices delivered across Rajamahendravaram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

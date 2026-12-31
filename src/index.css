@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-saffron: #D97706;
+  --color-saffron-bright: #F59E0B;
+  --color-saffron-deep: #B45309;
+  --color-berry: #BE185D;
+  --color-berry-soft: #FDF2F8;
+  --color-citrus: #16A34A;
+  --color-citrus-lime: #65A30D;
+  --color-maroon: #7F1D1D;
+  --color-cream: #FFFBF5;
+  --color-parchment: #F7EFE2;
+  --color-espresso: #291B12;
+  --color-espresso-muted: #6B5344;
+  --color-veg: #15803D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFBF5;
+    color: #291B12;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+    overflow-x: clip;
+  }
+
+  body {
+    overscroll-behavior-y: contain;
+    overflow-x: clip;
+  }
+
+  button, a, [role="button"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.bottom-above-nav {
+  bottom: calc(60px + env(safe-area-inset-bottom) + 10px);
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #f3e9db 25%, #fcf6ed 50%, #f3e9db 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.45s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-shimmer {
+    animation: none;
+  }
+}
+
+@keyframes urgent-border {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
+  }
+}
+
+.animate-urgent-border {
+  animation: urgent-border 1.4s ease-in-out infinite;
+}
+
+@media print {
+  body.printing-thermal * {
+    visibility: hidden;
+  }
+  body.printing-thermal #thermal-print-area,
+  body.printing-thermal #thermal-print-area * {
+    visibility: visible;
+  }
+  body.printing-thermal #thermal-print-area {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 80mm;
+    padding: 4mm;
+    background: #ffffff;
+    color: #000000;
+    box-shadow: none;
+    border: none;
+  }
+
+  body.printing-invoice * {
+    visibility: hidden;
+  }
+  body.printing-invoice #customer-invoice-area,
+  body.printing-invoice #customer-invoice-area * {
+    visibility: visible;
+  }
+  body.printing-invoice #customer-invoice-area {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 24px;
+    background: #ffffff;
+    color: #111827;
+    box-shadow: none;
+    border: none;
+  }
+}
+
+@keyframes badge-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-badge-shimmer {
+  background-size: 200% 100%;
+  animation: badge-shimmer 3.2s linear infinite;
+}
+
+@keyframes ken-burns-in {
+  0% { transform: scale(1.0) translate3d(0, 0, 0); }
+  100% { transform: scale(1.13) translate3d(-1.5%, -1%, 0); }
+}
+
+@keyframes ken-burns-pan-right {
+  0% { transform: scale(1.08) translate3d(-2%, 0, 0); }
+  100% { transform: scale(1.15) translate3d(2%, -1%, 0); }
+}
+
+@keyframes ken-burns-out {
+  0% { transform: scale(1.14) translate3d(1%, -1%, 0); }
+  100% { transform: scale(1.02) translate3d(-1%, 0.5%, 0); }
+}
+
+@keyframes ken-burns-pan-left {
+  0% { transform: scale(1.08) translate3d(2%, 0.5%, 0); }
+  100% { transform: scale(1.15) translate3d(-2%, -1%, 0); }
+}
+
+@keyframes video-light-sweep {
+  0% { transform: translateX(-100%) skewX(-18deg); opacity: 0; }
+  25% { opacity: 0.22; }
+  65% { opacity: 0.14; }
+  100% { transform: translateX(220%) skewX(-18deg); opacity: 0; }
+}
+
+@keyframes slide-progress {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+.anim-kb-in {
+  animation: ken-burns-in 7.5s ease-out forwards;
+}
+.anim-kb-right {
+  animation: ken-burns-pan-right 7.5s ease-out forwards;
+}
+.anim-kb-out {
+  animation: ken-burns-out 7.5s ease-out forwards;
+}
+.anim-kb-left {
+  animation: ken-burns-pan-left 7.5s ease-out forwards;
+}
+.anim-light-sweep {
+  animation: video-light-sweep 6.5s ease-in-out infinite;
+}
+.anim-slide-progress {
+  transform-origin: left center;
+  animation: slide-progress 6.5s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-badge-shimmer,
+  .animate-urgent-border,
+  .anim-kb-in,
+  .anim-kb-right,
+  .anim-kb-out,
+  .anim-kb-left,
+  .anim-light-sweep,
+  .anim-slide-progress {
+    animation: none;
+  }
+}
+

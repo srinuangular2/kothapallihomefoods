@@ -1,0 +1,1967 @@
+{
+  "categories": [
+    {
+      "id": "cat-sweets",
+      "slug": "desserts-sweets",
+      "name": "Desserts (Sweets)",
+      "shortName": "Sweets",
+      "description": "Pure cow ghee Andhra sweets crafted fresh every morning.",
+      "group": "Sweets",
+      "image": "/src/assets/images/product_bellam_halwa_1798627999403.jpg",
+      "sortOrder": 1,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    },
+    {
+      "id": "cat-boxes",
+      "slug": "assorted-sweets-box",
+      "name": "Assorted Sweets Box",
+      "shortName": "Gift Boxes",
+      "description": "Curated festival hampers and dry-fruit mithai boxes.",
+      "group": "Sweets",
+      "image": "/src/assets/images/product_assorted_box_1798628000224.jpg",
+      "sortOrder": 2,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    },
+    {
+      "id": "cat-snacks",
+      "slug": "snacks",
+      "name": "Snacks",
+      "shortName": "Snacks",
+      "description": "Crisp evening puffs, samosas, and hot savory bites.",
+      "group": "Snacks & Namkeens",
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "sortOrder": 3,
+      "timingEnabled": true,
+      "openTime": "16:00",
+      "closeTime": "21:30"
+    },
+    {
+      "id": "cat-drinks",
+      "slug": "drinks-juice-bar",
+      "name": "Drinks (Beverages & Juice Bar)",
+      "shortName": "Juice Bar",
+      "description": "Cold-pressed seasonal fruit juices, badam milk, and lassi.",
+      "group": "Juice Bar",
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "sortOrder": 4,
+      "timingEnabled": true,
+      "openTime": "09:30",
+      "closeTime": "21:45"
+    },
+    {
+      "id": "cat-namkeens",
+      "slug": "namkeens",
+      "name": "Namkeens",
+      "shortName": "Namkeens",
+      "description": "Home-style mixtures, karapusa, and crunchy Andhra savories.",
+      "group": "Snacks & Namkeens",
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "sortOrder": 5,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    },
+    {
+      "id": "cat-biscuits",
+      "slug": "biscuits",
+      "name": "Biscuits",
+      "shortName": "Biscuits",
+      "description": "Oven-warm butter, badam, kaju, and chocolate bakery biscuits.",
+      "group": "Bakery",
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "sortOrder": 6,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    },
+    {
+      "id": "cat-cakes",
+      "slug": "special-cakes",
+      "name": "Special Cakes",
+      "shortName": "Cakes",
+      "description": "Fresh cream celebration cakes with eggless and message options.",
+      "group": "Bakery",
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "sortOrder": 7,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    },
+    {
+      "id": "cat-combos",
+      "slug": "combos",
+      "name": "Combos",
+      "shortName": "Combos",
+      "description": "Value family packs combining sweets, snacks, and chilled juices.",
+      "group": "Combos",
+      "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+      "sortOrder": 8,
+      "timingEnabled": false,
+      "openTime": "08:00",
+      "closeTime": "22:00"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-bellam-halwa",
+      "name": "Bellam Ghee Halwa",
+      "categoryId": "cat-sweets",
+      "categorySlug": "desserts-sweets",
+      "description": "Signature Godavari jaggery halwa slow-cooked in pure cow ghee and loaded with roasted whole cashews and saffron.",
+      "price": 180,
+      "originalPrice": 200,
+      "image": "/src/assets/images/product_bellam_halwa_1798627999403.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 318,
+      "inStock": true,
+      "featured": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "5 days ambient",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 180,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 350,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 680,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-kaju-katli",
+      "name": "Kaju Katli",
+      "categoryId": "cat-sweets",
+      "categorySlug": "desserts-sweets",
+      "description": "Silky diamond-cut cashew fudge crafted with select Goan cashews and delicate edible silver leaf.",
+      "price": 290,
+      "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 244,
+      "inStock": true,
+      "featured": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Gift Box"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "10 days ambient",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 290,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 560,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 1090,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-motichoor-laddu",
+      "name": "Motichoor Laddu",
+      "categoryId": "cat-sweets",
+      "categorySlug": "desserts-sweets",
+      "description": "Tiny golden boondi pearls steeped in saffron-cardamom syrup, hand-rolled with melon seeds and pure ghee.",
+      "price": 165,
+      "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 196,
+      "inStock": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "4 days ambient",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 165,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 320,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 620,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-pootharekulu",
+      "name": "Atreyapuram Pootharekulu",
+      "categoryId": "cat-sweets",
+      "categorySlug": "desserts-sweets",
+      "description": "Paper-thin rice starch wafers layered with powdered jaggery, pure ghee, and crushed dry fruits.",
+      "price": 220,
+      "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 412,
+      "inStock": true,
+      "featured": true,
+      "tags": [
+        "Bestseller",
+        "Gift Box"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "14 days ambient",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "Box of 5 (250g)",
+          "price": 220,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "Box of 10 (500g)",
+          "price": 420,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "Festive Pack of 20",
+          "price": 820,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-sugarfree-dates",
+      "name": "Sugar-Free Dates Dry Fruit Roll",
+      "categoryId": "cat-sweets",
+      "categorySlug": "desserts-sweets",
+      "description": "Naturally sweetened with Medjool dates, figs, almonds, pistachios, and walnuts — zero refined sugar.",
+      "price": 310,
+      "image": "/src/assets/images/product_assorted_box_1798628000224.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 89,
+      "inStock": true,
+      "tags": [
+        "Sugar-Free",
+        "Gift Box"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "15 days chilled",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 310,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 600,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 1180,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-box-500",
+      "name": "Classic Assorted Sweets Box",
+      "categoryId": "cat-boxes",
+      "categorySlug": "assorted-sweets-box",
+      "description": "A hand-packed keepsake box featuring Kaju Katli, Bellam Ghee Halwa, Motichoor Laddu, and Pootharekulu.",
+      "price": 490,
+      "originalPrice": 540,
+      "image": "/src/assets/images/product_assorted_box_1798628000224.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 164,
+      "inStock": true,
+      "featured": true,
+      "tags": [
+        "Gift Box",
+        "Bestseller"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "7 days ambient",
+      "variants": [
+        {
+          "id": "v-500",
+          "label": "500g Box",
+          "price": 490,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg Box",
+          "price": 940,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": [
+        {
+          "id": "ad-ribbon",
+          "label": "Festive Ribbon & Card",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": "prod-dry-fruit-box",
+      "name": "Premium Dry Fruit Gift Box",
+      "categoryId": "cat-boxes",
+      "categorySlug": "assorted-sweets-box",
+      "description": "Gold-foil partitioned hamper with Pistachio Barfi, Anjeer Rolls, Kaju Katli, and roasted dry-fruit bites.",
+      "price": 780,
+      "originalPrice": 860,
+      "image": "/src/assets/images/product_assorted_box_1798628000224.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 112,
+      "inStock": true,
+      "tags": [
+        "Gift Box",
+        "Festive"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "12 days ambient",
+      "variants": [
+        {
+          "id": "v-500",
+          "label": "500g Hamper",
+          "price": 780,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg Royal Hamper",
+          "price": 1490,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": [
+        {
+          "id": "ad-ribbon",
+          "label": "Festive Ribbon & Card",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": "prod-onion-samosa",
+      "name": "Hot Onion Samosa (4 pcs)",
+      "categoryId": "cat-snacks",
+      "categorySlug": "snacks",
+      "description": "Crisp flaky pastry triangles stuffed with spiced caramelized onions, green chilli, and fresh coriander.",
+      "price": 60,
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 205,
+      "inStock": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Today"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-4",
+          "label": "4 pcs",
+          "price": 60,
+          "inStock": true
+        },
+        {
+          "id": "v-8",
+          "label": "8 pcs Party Pack",
+          "price": 115,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-veg-puff",
+      "name": "Bakery Masala Veg Puff",
+      "categoryId": "cat-snacks",
+      "categorySlug": "snacks",
+      "description": "Golden buttery puff pastry baked fresh every afternoon with aromatic potato, pea, and roasted spice filling.",
+      "price": 45,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.6,
+      "reviewsCount": 138,
+      "inStock": true,
+      "freshToday": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-2",
+          "label": "2 pcs",
+          "price": 45,
+          "inStock": true
+        },
+        {
+          "id": "v-4",
+          "label": "4 pcs",
+          "price": 85,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-paneer-roll",
+      "name": "Spiced Paneer Bakery Roll",
+      "categoryId": "cat-snacks",
+      "categorySlug": "snacks",
+      "description": "Soft toasted milk roll filled with tawa-roasted paneer cubes, mint chutney, and pickled onions.",
+      "price": 85,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 74,
+      "inStock": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-1",
+          "label": "Single Roll",
+          "price": 85,
+          "inStock": true
+        },
+        {
+          "id": "v-2",
+          "label": "Pack of 2",
+          "price": 160,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-badam-milk",
+      "name": "Chilled Saffron Badam Milk",
+      "categoryId": "cat-drinks",
+      "categorySlug": "drinks-juice-bar",
+      "description": "Slow-reduced milk blended with soaked almonds, Kashmiri saffron strands, crushed pistachios, and cardamom.",
+      "price": 90,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 287,
+      "inStock": true,
+      "featured": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Juice",
+        "Fresh Today"
+      ],
+      "customizationKind": "juice",
+      "variants": [
+        {
+          "id": "v-reg",
+          "label": "Regular (300 ml)",
+          "price": 90,
+          "inStock": true
+        },
+        {
+          "id": "v-lg",
+          "label": "Large (500 ml)",
+          "price": 140,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-mango-shake",
+      "name": "Fresh Banginapalli Mango Shake",
+      "categoryId": "cat-drinks",
+      "categorySlug": "drinks-juice-bar",
+      "description": "Thick seasonal Andhra mango milkshake blended fresh to order with chilled full-cream milk.",
+      "price": 110,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 173,
+      "inStock": true,
+      "freshToday": true,
+      "tags": [
+        "Fresh Juice",
+        "Bestseller"
+      ],
+      "customizationKind": "juice",
+      "variants": [
+        {
+          "id": "v-reg",
+          "label": "Regular (300 ml)",
+          "price": 110,
+          "inStock": true
+        },
+        {
+          "id": "v-lg",
+          "label": "Large (500 ml)",
+          "price": 165,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-pomegranate-juice",
+      "name": "Pure Pomegranate Juice",
+      "categoryId": "cat-drinks",
+      "categorySlug": "drinks-juice-bar",
+      "description": "Freshly pressed ruby pomegranate arils with zero artificial color, water, or preservatives.",
+      "price": 120,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 95,
+      "inStock": true,
+      "tags": [
+        "Fresh Juice",
+        "Sugar-Free"
+      ],
+      "customizationKind": "juice",
+      "variants": [
+        {
+          "id": "v-reg",
+          "label": "Regular (300 ml)",
+          "price": 120,
+          "inStock": true
+        },
+        {
+          "id": "v-lg",
+          "label": "Large (500 ml)",
+          "price": 185,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-mosambi-juice",
+      "name": "Fresh Mosambi Mint Juice",
+      "categoryId": "cat-drinks",
+      "categorySlug": "drinks-juice-bar",
+      "description": "Refreshing sweet lime juice brightened with crushed mint leaves and a pinch of black salt.",
+      "price": 75,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.6,
+      "reviewsCount": 118,
+      "inStock": true,
+      "tags": [
+        "Fresh Juice"
+      ],
+      "customizationKind": "juice",
+      "variants": [
+        {
+          "id": "v-reg",
+          "label": "Regular (300 ml)",
+          "price": 75,
+          "inStock": true
+        },
+        {
+          "id": "v-lg",
+          "label": "Large (500 ml)",
+          "price": 115,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-sweet-lassi",
+      "name": "Punjabi Malai Sweet Lassi",
+      "categoryId": "cat-drinks",
+      "categorySlug": "drinks-juice-bar",
+      "description": "Thick hand-churned curd lassi finished with a velvety malai crown and fragrant rose essence.",
+      "price": 80,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 84,
+      "inStock": true,
+      "tags": [
+        "Fresh Juice"
+      ],
+      "customizationKind": "juice",
+      "variants": [
+        {
+          "id": "v-reg",
+          "label": "Regular (300 ml)",
+          "price": 80,
+          "inStock": true
+        },
+        {
+          "id": "v-lg",
+          "label": "Large (500 ml)",
+          "price": 125,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-andhra-mixture",
+      "name": "Andhra Special Mixture",
+      "categoryId": "cat-namkeens",
+      "categorySlug": "namkeens",
+      "description": "Traditional crisp gram-flour mixture tossed with roasted peanuts, cashews, curry leaves, and mild chilli.",
+      "price": 95,
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 214,
+      "inStock": true,
+      "featured": true,
+      "tags": [
+        "Bestseller"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "20 days sealed",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 95,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 185,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 360,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-karapusa",
+      "name": "Home-Style Karapusa (Sev)",
+      "categoryId": "cat-namkeens",
+      "categorySlug": "namkeens",
+      "description": "Delicate golden ajwain-scented gram flour sev fried crisp in fresh refined groundnut oil.",
+      "price": 90,
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 132,
+      "inStock": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "20 days sealed",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 90,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 175,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 340,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-sakinalu-murukku",
+      "name": "Sesame Butter Murukku",
+      "categoryId": "cat-namkeens",
+      "categorySlug": "namkeens",
+      "description": "Hand-spiraled rice flour chakli studded with toasted white sesame seeds and cumin.",
+      "price": 105,
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 91,
+      "inStock": true,
+      "tags": [
+        "Bestseller"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "21 days sealed",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 105,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 200,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 390,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-kaju-biscuits",
+      "name": "Kaju Biscuits",
+      "categoryId": "cat-biscuits",
+      "categorySlug": "biscuits",
+      "description": "Melt-in-mouth bakery butter biscuits generously folded with crushed golden cashew nuts.",
+      "price": 110,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 184,
+      "inStock": true,
+      "featured": true,
+      "freshToday": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "25 days airtight",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 110,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 210,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 410,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-badam-biscuits",
+      "name": "Badam Biscuits",
+      "categoryId": "cat-biscuits",
+      "categorySlug": "biscuits",
+      "description": "Golden crisp almond cookies topped with toasted slivered badam and a touch of cardamom.",
+      "price": 115,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 141,
+      "inStock": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "25 days airtight",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 115,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 220,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 430,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-choco-biscuits",
+      "name": "Chocolate Biscuits",
+      "categoryId": "cat-biscuits",
+      "categorySlug": "biscuits",
+      "description": "Rich cocoa bakery cookies packed with dark chocolate chunks and crisp caramelized edges.",
+      "price": 105,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 162,
+      "inStock": true,
+      "tags": [
+        "Bestseller"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "25 days airtight",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 105,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 200,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 390,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-salt-biscuits",
+      "name": "Classic Salt Biscuits",
+      "categoryId": "cat-biscuits",
+      "categorySlug": "biscuits",
+      "description": "Light, flaky tea-time salted biscuits dusted lightly with roasted cumin — Rajahmundry evening favorite.",
+      "price": 85,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.6,
+      "reviewsCount": 108,
+      "inStock": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "30 days airtight",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 85,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 165,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 320,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-fruit-biscuits",
+      "name": "Tutti Frutti Biscuits",
+      "categoryId": "cat-biscuits",
+      "categorySlug": "biscuits",
+      "description": "Soft-crisp nostalgic bakery biscuits studded with candied fruit cubes and pure vanilla.",
+      "price": 95,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 79,
+      "inStock": true,
+      "tags": [
+        "Fresh Today"
+      ],
+      "customizationKind": "weight",
+      "shelfLife": "25 days airtight",
+      "variants": [
+        {
+          "id": "v-250",
+          "label": "250g",
+          "price": 95,
+          "weight": "250g",
+          "inStock": true
+        },
+        {
+          "id": "v-500",
+          "label": "500g",
+          "price": 185,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg",
+          "price": 360,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-truffle-cake",
+      "name": "Dark Chocolate Truffle Cake",
+      "categoryId": "cat-cakes",
+      "categorySlug": "special-cakes",
+      "description": "Moist cocoa sponge layered with silky Belgian-style dark chocolate ganache and hand-shaved chocolate curls.",
+      "price": 540,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 152,
+      "inStock": true,
+      "featured": true,
+      "tags": [
+        "Bestseller",
+        "Eggless"
+      ],
+      "customizationKind": "cake",
+      "variants": [
+        {
+          "id": "v-500",
+          "label": "500g Cake",
+          "price": 540,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg Cake",
+          "price": 990,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": [
+        {
+          "id": "ad-candle",
+          "label": "Sparkler Candle Set",
+          "price": 45
+        },
+        {
+          "id": "ad-topper",
+          "label": "Golden Acrylic Topper",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": "prod-butterscotch-cake",
+      "name": "Classic Butterscotch Crunch Cake",
+      "categoryId": "cat-cakes",
+      "categorySlug": "special-cakes",
+      "description": "Vanilla sponge dressed in whipped caramel cream and topped with golden praline cashew crunch.",
+      "price": 460,
+      "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+      "isVeg": true,
+      "rating": 4.7,
+      "reviewsCount": 98,
+      "inStock": true,
+      "tags": [
+        "Eggless",
+        "Fresh Today"
+      ],
+      "customizationKind": "cake",
+      "variants": [
+        {
+          "id": "v-500",
+          "label": "500g Cake",
+          "price": 460,
+          "weight": "500g",
+          "inStock": true
+        },
+        {
+          "id": "v-1000",
+          "label": "1 kg Cake",
+          "price": 880,
+          "weight": "1 kg",
+          "inStock": true
+        }
+      ],
+      "addons": [
+        {
+          "id": "ad-candle",
+          "label": "Sparkler Candle Set",
+          "price": 45
+        },
+        {
+          "id": "ad-topper",
+          "label": "Golden Acrylic Topper",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": "prod-evening-combo",
+      "name": "Evening Tea & Snack Combo",
+      "categoryId": "cat-combos",
+      "categorySlug": "combos",
+      "description": "4 Hot Onion Samosas + 250g Andhra Special Mixture + 250g Kaju Biscuits — made for family evenings.",
+      "price": 249,
+      "originalPrice": 265,
+      "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 127,
+      "inStock": true,
+      "featured": true,
+      "tags": [
+        "Bestseller",
+        "Fresh Today"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-std",
+          "label": "Serves 3–4",
+          "price": 249,
+          "inStock": true
+        },
+        {
+          "id": "v-fam",
+          "label": "Family Pack (Serves 6–8)",
+          "price": 469,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-festive-combo",
+      "name": "Sri Kothapalli Family Celebration Pack",
+      "categoryId": "cat-combos",
+      "categorySlug": "combos",
+      "description": "500g Classic Assorted Sweets Box + 250g Bellam Ghee Halwa + 2 Chilled Saffron Badam Milks.",
+      "price": 799,
+      "originalPrice": 850,
+      "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+      "isVeg": true,
+      "rating": 4.9,
+      "reviewsCount": 93,
+      "inStock": true,
+      "tags": [
+        "Gift Box",
+        "Festive"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-std",
+          "label": "Standard Celebration Pack",
+          "price": 799,
+          "inStock": true
+        },
+        {
+          "id": "v-grand",
+          "label": "Grand Host Pack",
+          "price": 1499,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    },
+    {
+      "id": "prod-snack-juice-combo",
+      "name": "Crisp Puff & Fresh Juice Duo",
+      "categoryId": "cat-combos",
+      "categorySlug": "combos",
+      "description": "2 Masala Veg Puffs + 1 Fresh Mosambi Mint Juice + 1 Chilled Saffron Badam Milk.",
+      "price": 199,
+      "originalPrice": 210,
+      "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+      "isVeg": true,
+      "rating": 4.8,
+      "reviewsCount": 68,
+      "inStock": true,
+      "tags": [
+        "Fresh Juice",
+        "Fresh Today"
+      ],
+      "customizationKind": "standard",
+      "variants": [
+        {
+          "id": "v-duo",
+          "label": "Combo for 2",
+          "price": 199,
+          "inStock": true
+        }
+      ],
+      "addons": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1045",
+      "orderNumber": "SK-1045",
+      "customerName": "Smoke Test",
+      "customerPhone": "9848099999",
+      "items": [
+        {
+          "id": "oi-4c90e6",
+          "productId": "prod-bellam-halwa",
+          "name": "Bellam Ghee Halwa",
+          "variantLabel": "250g",
+          "unitPrice": 180,
+          "quantity": 2,
+          "lineTotal": 360,
+          "image": "/src/assets/images/product_bellam_halwa_1798627999403.jpg",
+          "categorySlug": "desserts-sweets",
+          "giftWrap": true
+        }
+      ],
+      "subtotal": 360,
+      "giftWrapFee": 50,
+      "discountAmount": 0,
+      "loyaltyPointsRedeemed": 0,
+      "loyaltyPointsEarned": 17,
+      "deliveryFee": 0,
+      "taxAmount": 21,
+      "totalAmount": 431,
+      "deliverySlot": "Pickup",
+      "paymentMethod": "UPI",
+      "paymentGateway": "razorpay",
+      "gatewayOrderId": "order_9f7fb1458aa6c6",
+      "gatewayPaymentId": "pay_5d321d647752a9",
+      "upiApp": "PhonePe",
+      "paymentStatus": "Paid",
+      "paymentLifecycle": "Paid",
+      "address": {
+        "id": "a1",
+        "label": "Home",
+        "recipientName": "Smoke",
+        "phone": "9848099999",
+        "line1": "Pickup",
+        "area": "Danavaipeta",
+        "city": "Rajamahendravaram",
+        "pincode": "533103"
+      },
+      "status": "Order Placed",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T11:48:49.140Z",
+          "note": "Store pickup order confirmed at Gandhi Park Rd counter"
+        }
+      ],
+      "createdAt": "2026-12-30T11:48:49.140Z",
+      "updatedAt": "2026-12-30T11:48:49.140Z",
+      "customerRating": 5
+    },
+    {
+      "id": "ord-1044",
+      "orderNumber": "SK-1044",
+      "customerName": "Sravani Krishna",
+      "customerPhone": "9490112388",
+      "items": [
+        {
+          "id": "oi-36aad8",
+          "productId": "prod-bellam-halwa",
+          "name": "Bellam Ghee Halwa",
+          "variantLabel": "500g",
+          "unitPrice": 350,
+          "quantity": 1,
+          "lineTotal": 350,
+          "image": "/src/assets/images/product_bellam_halwa_1798627999403.jpg",
+          "categorySlug": "desserts-sweets"
+        },
+        {
+          "id": "oi-23ae65",
+          "productId": "prod-badam-milk",
+          "name": "Chilled Saffron Badam Milk",
+          "variantLabel": "Regular (300 ml)",
+          "unitPrice": 90,
+          "quantity": 2,
+          "lineTotal": 180,
+          "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+          "categorySlug": "drinks-juice-bar",
+          "customizationSummary": "Less Ice · Less Sugar"
+        }
+      ],
+      "subtotal": 530,
+      "discountAmount": 0,
+      "deliveryFee": 0,
+      "taxAmount": 27,
+      "totalAmount": 557,
+      "deliverySlot": "Express",
+      "paymentMethod": "UPI",
+      "upiApp": "PhonePe",
+      "paymentStatus": "Paid",
+      "address": {
+        "id": "addr-1798630310853",
+        "label": "Home",
+        "recipientName": "Sravani Krishna",
+        "phone": "9490112388",
+        "line1": "Flat 204, Sri Towers, Ava Road",
+        "area": "Ava Road",
+        "city": "Rajamahendravaram",
+        "pincode": "533106"
+      },
+      "instructions": "Pack sweets in airtight gift box with spoon.",
+      "status": "Order Placed",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T11:31:50.854Z",
+          "note": "Incoming order received at Gandhi Park Rd store"
+        }
+      ],
+      "createdAt": "2026-12-30T11:31:50.854Z",
+      "updatedAt": "2026-12-30T11:31:50.854Z"
+    },
+    {
+      "id": "ord-1043",
+      "orderNumber": "SK-1043",
+      "customerName": "Srinivas Meesala",
+      "customerPhone": "9160415851",
+      "items": [
+        {
+          "id": "oi-04583d",
+          "productId": "prod-festive-combo",
+          "name": "Sri Kothapalli Family Celebration Pack",
+          "variantLabel": "Standard Celebration Pack",
+          "unitPrice": 799,
+          "quantity": 3,
+          "lineTotal": 2397,
+          "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+          "categorySlug": "combos"
+        }
+      ],
+      "subtotal": 2397,
+      "discountAmount": 0,
+      "deliveryFee": 0,
+      "taxAmount": 120,
+      "totalAmount": 2517,
+      "deliverySlot": "Express",
+      "paymentMethod": "UPI",
+      "upiApp": "PhonePe",
+      "paymentStatus": "Paid",
+      "address": {
+        "id": "addr-1798629191698",
+        "label": "Home",
+        "recipientName": "Srinivas Meesala",
+        "phone": "9160415851",
+        "line1": "5-741, 9th Phase, Venkata Ramana Colony, Kukatpally, Hyderabad, Telangana 500085, India",
+        "area": "Danavaipeta / Prakasam Nagar",
+        "city": "Rajamahendravaram",
+        "pincode": "533103"
+      },
+      "status": "Order Placed",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T11:13:11.766Z",
+          "note": "Order received at Gandhi Park Rd store"
+        }
+      ],
+      "createdAt": "2026-12-30T11:13:11.766Z",
+      "updatedAt": "2026-12-30T11:13:11.766Z"
+    },
+    {
+      "id": "ord-1042",
+      "orderNumber": "SK-1042",
+      "userId": "usr-demo",
+      "customerName": "Lakshmi Narayana",
+      "customerPhone": "9848012345",
+      "items": [
+        {
+          "id": "oi-1",
+          "productId": "prod-bellam-halwa",
+          "name": "Bellam Ghee Halwa",
+          "variantLabel": "500g",
+          "unitPrice": 350,
+          "quantity": 1,
+          "lineTotal": 350,
+          "image": "/src/assets/images/product_bellam_halwa_1798627999403.jpg",
+          "categorySlug": "desserts-sweets"
+        },
+        {
+          "id": "oi-2",
+          "productId": "prod-badam-milk",
+          "name": "Chilled Saffron Badam Milk",
+          "variantLabel": "Regular (300 ml)",
+          "unitPrice": 90,
+          "quantity": 2,
+          "lineTotal": 180,
+          "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+          "categorySlug": "drinks-juice-bar",
+          "customizationSummary": "Less Ice · Less Sugar"
+        }
+      ],
+      "subtotal": 530,
+      "discountAmount": 53,
+      "couponCode": "KOTHAPALLI10",
+      "deliveryFee": 0,
+      "taxAmount": 24,
+      "totalAmount": 501,
+      "deliverySlot": "Express",
+      "paymentMethod": "UPI",
+      "upiApp": "PhonePe",
+      "paymentStatus": "Paid",
+      "address": {
+        "id": "addr-1",
+        "label": "Home",
+        "recipientName": "Lakshmi Narayana",
+        "phone": "9848012345",
+        "line1": "Flat 302, Godavari Enclave, Near Gandhi Park",
+        "landmark": "Opposite Sri Sai Temple",
+        "area": "Danavaipeta",
+        "city": "Rajamahendravaram",
+        "pincode": "533103"
+      },
+      "status": "Preparing Fresh",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T10:44:33.106Z",
+          "note": "Received at Danavaipeta kitchen"
+        },
+        {
+          "status": "Preparing Fresh",
+          "timestamp": "2026-12-30T10:49:33.106Z",
+          "note": "Halwa packed warm, badam milk chilling"
+        }
+      ],
+      "createdAt": "2026-12-30T10:44:33.106Z",
+      "updatedAt": "2026-12-30T10:49:33.106Z",
+      "prepMinutes": 25,
+      "acceptedAt": "2026-12-30T10:44:33.106Z"
+    },
+    {
+      "id": "ord-1041",
+      "orderNumber": "SK-1041",
+      "customerName": "Padmavathi Devi",
+      "customerPhone": "9440111222",
+      "items": [
+        {
+          "id": "oi-3",
+          "productId": "prod-box-500",
+          "name": "Classic Assorted Sweets Box",
+          "variantLabel": "1 kg Box",
+          "unitPrice": 940,
+          "quantity": 1,
+          "lineTotal": 940,
+          "image": "/src/assets/images/product_assorted_box_1798628000224.jpg",
+          "categorySlug": "assorted-sweets-box"
+        },
+        {
+          "id": "oi-4",
+          "productId": "prod-kaju-biscuits",
+          "name": "Kaju Biscuits",
+          "variantLabel": "250g",
+          "unitPrice": 110,
+          "quantity": 2,
+          "lineTotal": 220,
+          "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+          "categorySlug": "biscuits"
+        }
+      ],
+      "subtotal": 1160,
+      "discountAmount": 174,
+      "couponCode": "FESTIVE15",
+      "deliveryFee": 0,
+      "taxAmount": 49,
+      "totalAmount": 1035,
+      "deliverySlot": "Express",
+      "paymentMethod": "UPI",
+      "upiApp": "GPay",
+      "paymentStatus": "Paid",
+      "address": {
+        "id": "addr-padma",
+        "label": "Home",
+        "recipientName": "Padmavathi Devi",
+        "phone": "9440111222",
+        "line1": "D.No 14-2-9, Near Kotipalli Bus Stand",
+        "area": "Innispeta",
+        "city": "Rajamahendravaram",
+        "pincode": "533101"
+      },
+      "status": "Order Placed",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T10:54:33.106Z"
+        }
+      ],
+      "createdAt": "2026-12-30T10:54:33.106Z",
+      "updatedAt": "2026-12-30T10:54:33.106Z"
+    },
+    {
+      "id": "ord-1040",
+      "orderNumber": "SK-1040",
+      "customerName": "Ramesh Babu",
+      "customerPhone": "9989223344",
+      "items": [
+        {
+          "id": "oi-5",
+          "productId": "prod-truffle-cake",
+          "name": "Dark Chocolate Truffle Cake",
+          "variantLabel": "500g Cake",
+          "unitPrice": 540,
+          "quantity": 1,
+          "lineTotal": 540,
+          "image": "/src/assets/images/hero_bakery_specials_1798628000413.jpg",
+          "categorySlug": "special-cakes",
+          "customizationSummary": "Eggless · \"Happy Birthday Karthik\""
+        },
+        {
+          "id": "oi-6",
+          "productId": "prod-evening-combo",
+          "name": "Evening Tea & Snack Combo",
+          "variantLabel": "Serves 3–4",
+          "unitPrice": 249,
+          "quantity": 1,
+          "lineTotal": 249,
+          "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+          "categorySlug": "combos"
+        }
+      ],
+      "subtotal": 789,
+      "discountAmount": 0,
+      "deliveryFee": 0,
+      "taxAmount": 39,
+      "totalAmount": 828,
+      "deliverySlot": "Express",
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending COD",
+      "address": {
+        "id": "addr-ramesh",
+        "label": "Home",
+        "recipientName": "Ramesh Babu",
+        "phone": "9989223344",
+        "line1": "Plot 21, Tilak Road Extension",
+        "area": "Tilak Road",
+        "city": "Rajamahendravaram",
+        "pincode": "533106"
+      },
+      "status": "Out for Delivery",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T10:22:33.106Z"
+        },
+        {
+          "status": "Preparing Fresh",
+          "timestamp": "2026-12-30T10:30:33.106Z"
+        },
+        {
+          "status": "Out for Delivery",
+          "timestamp": "2026-12-30T10:48:33.106Z",
+          "note": "Dispatched with rider Srinivas"
+        }
+      ],
+      "createdAt": "2026-12-30T10:22:33.106Z",
+      "updatedAt": "2026-12-30T10:48:33.106Z",
+      "acceptedAt": "2026-12-30T10:22:33.106Z"
+    },
+    {
+      "id": "ord-1039",
+      "orderNumber": "SK-1039",
+      "userId": "usr-demo",
+      "customerName": "Lakshmi Narayana",
+      "customerPhone": "9848012345",
+      "items": [
+        {
+          "id": "oi-7",
+          "productId": "prod-pootharekulu",
+          "name": "Atreyapuram Pootharekulu",
+          "variantLabel": "Box of 10 (500g)",
+          "unitPrice": 420,
+          "quantity": 1,
+          "lineTotal": 420,
+          "image": "/src/assets/images/hero_sweets_feast_1798627997699.jpg",
+          "categorySlug": "desserts-sweets"
+        },
+        {
+          "id": "oi-8",
+          "productId": "prod-andhra-mixture",
+          "name": "Andhra Special Mixture",
+          "variantLabel": "500g",
+          "unitPrice": 185,
+          "quantity": 1,
+          "lineTotal": 185,
+          "image": "/src/assets/images/product_savory_snacks_1798628000847.jpg",
+          "categorySlug": "namkeens"
+        },
+        {
+          "id": "oi-9",
+          "productId": "prod-mango-shake",
+          "name": "Fresh Banginapalli Mango Shake",
+          "variantLabel": "Large (500 ml)",
+          "unitPrice": 165,
+          "quantity": 2,
+          "lineTotal": 330,
+          "image": "/src/assets/images/hero_juice_bar_1798627999621.jpg",
+          "categorySlug": "drinks-juice-bar",
+          "customizationSummary": "Regular Ice · Regular Sugar"
+        }
+      ],
+      "subtotal": 935,
+      "discountAmount": 50,
+      "couponCode": "JUICE50",
+      "deliveryFee": 0,
+      "taxAmount": 44,
+      "totalAmount": 929,
+      "deliverySlot": "Express",
+      "paymentMethod": "Card",
+      "paymentStatus": "Paid",
+      "address": {
+        "id": "addr-1",
+        "label": "Home",
+        "recipientName": "Lakshmi Narayana",
+        "phone": "9848012345",
+        "line1": "Flat 302, Godavari Enclave, Near Gandhi Park",
+        "landmark": "Opposite Sri Sai Temple",
+        "area": "Danavaipeta",
+        "city": "Rajamahendravaram",
+        "pincode": "533103"
+      },
+      "status": "Delivered",
+      "statusHistory": [
+        {
+          "status": "Order Placed",
+          "timestamp": "2026-12-30T07:30:33.106Z"
+        },
+        {
+          "status": "Preparing Fresh",
+          "timestamp": "2026-12-30T07:40:33.106Z"
+        },
+        {
+          "status": "Out for Delivery",
+          "timestamp": "2026-12-30T07:58:33.106Z"
+        },
+        {
+          "status": "Delivered",
+          "timestamp": "2026-12-30T08:12:33.106Z",
+          "note": "Handed over at reception"
+        }
+      ],
+      "createdAt": "2026-12-30T07:30:33.106Z",
+      "updatedAt": "2026-12-30T08:12:33.106Z",
+      "acceptedAt": "2026-12-30T07:30:33.106Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "KOTHAPALLI10",
+      "title": "10% Off First Order",
+      "description": "Enjoy 10% off up to ₹150 on orders of ₹300 or more.",
+      "discountType": "percentage",
+      "value": 10,
+      "maxDiscount": 150,
+      "minOrderValue": 300,
+      "active": true,
+      "usageLimit": 250,
+      "usedCount": 42,
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "id": "cpn-2",
+      "code": "FESTIVE15",
+      "title": "15% Off Sweet Boxes",
+      "description": "Save 15% up to ₹250 on celebration orders above ₹750.",
+      "discountType": "percentage",
+      "value": 15,
+      "maxDiscount": 250,
+      "minOrderValue": 750,
+      "active": true,
+      "usageLimit": 250,
+      "usedCount": 42,
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "id": "cpn-3",
+      "code": "JUICE50",
+      "title": "₹50 Off Evening Combos",
+      "description": "Flat ₹50 off on snack, biscuit & juice orders above ₹350.",
+      "discountType": "flat",
+      "value": 50,
+      "minOrderValue": 350,
+      "active": true,
+      "usageLimit": 250,
+      "usedCount": 42,
+      "expiresAt": "2027-03-31"
+    }
+  ],
+  "deliveryZones": [
+    {
+      "id": "zn-533103",
+      "areaName": "Danavaipeta / Prakasam Nagar",
+      "pincode": "533103",
+      "deliveryFee": 0,
+      "minOrderValue": 150,
+      "etaMinutes": "25–35 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533101",
+      "areaName": "Innispeta / Main Road",
+      "pincode": "533101",
+      "deliveryFee": 25,
+      "minOrderValue": 200,
+      "etaMinutes": "30–40 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533102",
+      "areaName": "Kambala Cheruvu / Pushkar Ghat",
+      "pincode": "533102",
+      "deliveryFee": 30,
+      "minOrderValue": 250,
+      "etaMinutes": "35–45 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533104",
+      "areaName": "Morampudi / Lalacheruvu",
+      "pincode": "533104",
+      "deliveryFee": 35,
+      "minOrderValue": 300,
+      "etaMinutes": "40–50 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533105",
+      "areaName": "Bommuru / Hukumpeta",
+      "pincode": "533105",
+      "deliveryFee": 40,
+      "minOrderValue": 350,
+      "etaMinutes": "40–55 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533106",
+      "areaName": "Ava Road / Tilak Road",
+      "pincode": "533106",
+      "deliveryFee": 25,
+      "minOrderValue": 200,
+      "etaMinutes": "30–40 mins",
+      "active": true
+    },
+    {
+      "id": "zn-533107",
+      "areaName": "Diwancheruvu / Airport Rd",
+      "pincode": "533107",
+      "deliveryFee": 45,
+      "minOrderValue": 400,
+      "etaMinutes": "45–60 mins",
+      "active": true
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-demo",
+      "name": "Lakshmi Narayana",
+      "phone": "9848012345",
+      "email": "lakshmi.rjy@example.com",
+      "createdAt": "2026-12-18T11:00:33.106Z",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "label": "Home",
+          "recipientName": "Lakshmi Narayana",
+          "phone": "9848012345",
+          "line1": "Flat 302, Godavari Enclave, Near Gandhi Park",
+          "landmark": "Opposite Sri Sai Temple",
+          "area": "Danavaipeta",
+          "city": "Rajamahendravaram",
+          "pincode": "533103"
+        },
+        {
+          "id": "addr-2",
+          "label": "Work",
+          "recipientName": "Lakshmi Narayana",
+          "phone": "9848012345",
+          "line1": "2nd Floor, Prakash Plaza, Main Road",
+          "area": "Innispeta",
+          "city": "Rajamahendravaram",
+          "pincode": "533101"
+        }
+      ]
+    }
+  ],
+  "staff": [
+    {
+      "id": "stf-owner",
+      "name": "Kothapalli Srinivas Rao",
+      "email": "owner@srikothapalli.in",
+      "phone": "9848000001",
+      "role": "owner",
+      "active": true,
+      "createdAt": "2026-11-30T11:31:35.771Z",
+      "passwordHash": "5944f9ef8f54ad23b86cda74e394b91fa5e74b451bd83d60f9730dde6b5e8454"
+    },
+    {
+      "id": "stf-kitchen",
+      "name": "Venkatesh Sharma",
+      "email": "kitchen@srikothapalli.in",
+      "phone": "9848000002",
+      "role": "kitchen",
+      "active": true,
+      "createdAt": "2026-12-09T15:31:35.771Z",
+      "passwordHash": "ed04145808dce7d34783e0072ec070ef6135f838fcc063a97506ad0cd623af37"
+    },
+    {
+      "id": "stf-rider-1",
+      "name": "Srinivasulu M.",
+      "email": "rider@srikothapalli.in",
+      "phone": "9848000003",
+      "role": "rider",
+      "active": true,
+      "vehicleNumber": "AP 39 K 4412",
+      "createdAt": "2026-12-13T19:31:35.771Z",
+      "passwordHash": "41f85b608e91d6aebf78b78ec79db2561d1a15778e1e4fdd5f55ad0d5985506f"
+    },
+    {
+      "id": "stf-rider-2",
+      "name": "Ravi Kumar P.",
+      "email": "ravi.rider@srikothapalli.in",
+      "phone": "9848000004",
+      "role": "rider",
+      "active": true,
+      "vehicleNumber": "AP 39 M 7820",
+      "createdAt": "2026-12-17T23:31:35.771Z",
+      "passwordHash": "41f85b608e91d6aebf78b78ec79db2561d1a15778e1e4fdd5f55ad0d5985506f"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-c575a6",
+      "orderNumber": "SK-1045",
+      "customerName": "Smoke Test",
+      "customerPhone": "9848099999",
+      "rating": 5,
+      "comment": "Verified fresh & crisp!",
+      "category": "desserts-sweets",
+      "createdAt": "2026-12-30T11:48:49.148Z"
+    },
+    {
+      "id": "rev-1",
+      "orderNumber": "SK-1039",
+      "customerName": "Lakshmi Narayana",
+      "customerPhone": "9848012345",
+      "rating": 5,
+      "comment": "Bellam Ghee Halwa arrived warm and the Pootharekulu were super crisp. Always our family choice!",
+      "category": "Sweets",
+      "createdAt": "2026-12-30T07:31:35.771Z"
+    },
+    {
+      "id": "rev-2",
+      "orderNumber": "SK-1036",
+      "customerName": "Sailaja Reddy",
+      "customerPhone": "9440998877",
+      "rating": 5,
+      "comment": "Chilled saffron badam milk and kaju biscuits were top-notch. Fast Danavaipeta delivery.",
+      "category": "Juice Bar",
+      "createdAt": "2026-12-29T23:31:35.771Z",
+      "reply": "Thank you Sailaja garu! Glad you loved the chilled badam milk.",
+      "repliedAt": "2026-12-30T01:31:35.771Z"
+    },
+    {
+      "id": "rev-3",
+      "orderNumber": "SK-1031",
+      "customerName": "Harish Varma",
+      "customerPhone": "9701445566",
+      "rating": 3,
+      "comment": "Mixture tasted great, but evening puffs arrived slightly lukewarm due to traffic near Main Road.",
+      "category": "Snacks",
+      "createdAt": "2026-12-29T13:31:35.771Z"
+    },
+    {
+      "id": "rev-4",
+      "orderNumber": "SK-1028",
+      "customerName": "Anusha Devi",
+      "customerPhone": "9010223311",
+      "rating": 2,
+      "comment": "Requested Less Sugar on pomegranate juice, tasted sweeter than expected. Please double check customization slips.",
+      "category": "Juice Bar",
+      "createdAt": "2026-12-29T05:31:35.771Z"
+    }
+  ],
+  "settings": {
+    "storeStatus": "OPEN",
+    "pausedUntil": null,
+    "rushHourMode": false,
+    "rushExtraMinutes": 15,
+    "freeDeliveryThreshold": 499,
+    "gstRate": 0.05,
+    "gstNumber": "37AABCS1429B1Z5",
+    "fssaiNumber": "10124006000412",
+    "acceptTimeoutSeconds": 180,
+    "weeklyHours": [
+      {
+        "day": "Monday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:00"
+      },
+      {
+        "day": "Tuesday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:00"
+      },
+      {
+        "day": "Wednesday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:00"
+      },
+      {
+        "day": "Thursday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:00"
+      },
+      {
+        "day": "Friday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:00"
+      },
+      {
+        "day": "Saturday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:30"
+      },
+      {
+        "day": "Sunday",
+        "open": true,
+        "from": "08:00",
+        "to": "22:30"
+      }
+    ],
+    "holidays": [
+      {
+        "id": "hol-1",
+        "date": "2027-01-14",
+        "reason": "Bhogi — Half-day Morning Only"
+      }
+    ]
+  },
+  "orderSeq": 1046
+}
